@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-agent-llamaindex"
+version = "0.1.0"
+description = "LlamaIndex agentic RAG project over local PDF files"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "llama-index",
+    "llama-index-llms-groq",
+    "llama-index-embeddings-huggingface",
+    "python-dotenv",
+    "pypdf",
+    "sentence-transformers",
+    "langsmith",
+]
+
+[project.scripts]
+rag-agent = "rag_agent.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

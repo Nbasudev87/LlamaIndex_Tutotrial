@@ -1,0 +1,7 @@
+llama-index
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+python-dotenv
+pypdf
+sentence-transformers
+langsmith
